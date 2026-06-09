@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Site do Zero</title>
+    
+    <!-- 🎨 ESTILO DO SITE (CSS) -->
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #0f172a;
+            color: #f8fafc;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .card {
+            background-color: #1e293b;
+            padding: 40px;
+            border-radius: 16px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+            text-align: center;
+            max-width: 400px;
+            width: 100%;
+            border: 1px solid #334155;
+        }
+
+        h1 {
+            color: #38bdf8;
+            font-size: 24px;
+            margin-bottom: 16px;
+        }
+
+        p {
+            color: #94a3b8;
+            font-size: 16px;
+            line-height: 1.5;
+            margin-bottom: 24px;
+        }
+
+        button {
+            background-color: #38bdf8;
+            color: #0f172a;
+            border: none;
+            padding: 12px 24px;
+            font-size: 16px;
+            font-weight: bold;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        button:hover {
+            background-color: #0ea5e9;
+            transform: scale(1.05);
+        }
+
+        button:active {
+            transform: scale(0.95);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 🏗️ ESTRUTURA DO SITE (HTML) -->
+    <div class="card">
+        <h1>Site Criado do Zero!</h1>
+        <p>Este layout moderno já inclui estrutura, folha de estilo integrada e comportamento interativo automatizado.</p>
+        <button id="botaoAcao">Ativar Interatividade</button>
+    </div>
+
+    <!-- ⚙️ LÓGICA DO SITE (JAVASCRIPT) -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const botao = document.getElementById('botaoAcao');
+            
+            botao.addEventListener('click', () => {
+                // Muda o visual do botão temporariamente
+                botao.style.backgroundColor = '#22c55e';
+                botao.style.color = '#ffffff';
+                botao.innerText = 'Funciona! 🎉';
+                
+                // Exibe a mensagem de sucesso após o clique
+                setTimeout(() => {
+                    alert('Parabéns! Seu script HTML, CSS e JavaScript está rodando com sucesso no navegador.');
+                    // Reseta o botão original
+                    botao.style.backgroundColor = '#38bdf8';
+                    botao.style.color = '#0f172a';
+                    botao.innerText = 'Ativar Interatividade';
+                }, 100);
+            });
+        });
+    </script>
+
+</body>
+</html>
